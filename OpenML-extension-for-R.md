@@ -1,0 +1,1 @@
+With the R package "openML" (under construction) you will be able to communicate with the OpenML server in a comfortable way. 
