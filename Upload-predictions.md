@@ -1,16 +1,31 @@
-The predictions data.frame has to be in a certain form in order to be accepted by the server. For a classification task, this means it has to contain the following columns:
+The predictions data.frame has to be in a certain form in order to be accepted by the server. These columns have to be present:
 * repeat 
 * fold 
 * row_id     
-* prediction 
-* confidence.classname1
-* confidence.classname2
-* ...
+* prediction  
 
-# Compute predictions of an MLR learner for an OpenML task
-The following call returns a data.frame of predictions in a way that is accepted by the server:
+and additionally, in case of a classification task:
+* confidence.*classname_1* 
+* confidence.*classname_2* 
+* ... (one column for each level of the target variable).
+
+**Note: The columns "repeat", "fold" and "row_id" have to be zero-based!** 
+
+Example: An excerpt from predictions for task 1 (data: iris, 10-fold CV, 2 repeats)
+
+        repeat fold row_id      prediction confidence.Iris-setosa confidence.Iris-versicolor confidence.Iris-virginica  
+    1        0    0    140  Iris-virginica                      0                          0                         1  
+    51       0    3     37     Iris-setosa                      1                          0                         0  
+    150      0    9     76  Iris-virginica                      0                          0                         1  
+    151      1    0    110  Iris-virginica                      0                          0                         1  
+    300      1    9     58 Iris-versicolor                      0                          1                         0  
+
+# Compute predictions of an mlr learner for an OpenML task
+If you are working with [mlr](https://github.com/berndbischl/mlr), you can use the OpenML function `runTask` that returns a data.frame of predictions in the desired form:
 
 `predictions <- runTask(task, learner)`  
+
+If the prediction type of the learner is set to "response" instead of "prob", the confidence-columns will look like in this short example:
 
 # Upload predictions to the server
     # Define the run description
