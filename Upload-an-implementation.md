@@ -3,12 +3,19 @@ If you want to upload predictions of an algorithm for a certain task, you have t
 # Get a valid session hash
 In order to upload anything to the server, you have to authenticate your identity first. Therefore, you need to be registered at openml.org. Use the following function to get an authentication hash that is valid for one hour:
 
-`hash <- authenticateUser(username = "your@email.com", password = "your_password")`
+
+```r
+hash <- authenticateUser(username = "your@email.com", password = "your_password")
+```
 
 # Create an mlr learner and upload it to the server
-There are some helper functions in case you are using the package 'mlr' (Machine Learning in R). To upload an mlr learner you have to convert it into an OpenML implementation description object. This can be made by the function `createOpenMLImplementationForMLRLearner`:
+There are some helper functions in case you are using the package [mlr](https://github.com/berndbischl/mlr) (Machine Learning in R). To upload an mlr learner you have to convert it into an OpenML implementation description object. This can be made by the function `createOpenMLImplementationForMLRLearner`:
 
-    library(mlr)
-    learner <- makeLearner("classif.rpart")
-    impl <- createOpenMLImplementationForMLRLearner(learner, version = "1.0")
-    uploadOpenMLImplementation(impl, session.hash = hash)
+
+```r
+library(mlr)
+learner <- makeLearner("classif.rpart")
+openML.impl <- createOpenMLImplementationForMLRLearner(learner)
+uploadOpenMLImplementation(openML.impl, session.hash = hash)
+```
+

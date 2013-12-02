@@ -5,24 +5,22 @@ http://openml.org/search.
 
 The following call returns an OpenML task object: 
 
-```r
-task <- downloadOpenMLTask(id = 1)
-```
 
 ```r
+task <- downloadOpenMLTask(id = 4)
 print(task)
 ```
 
 ```
 ## 
-## Task ID ::  1 
+## Task ID ::  4 
 ## 
 ## Task Type ::  Supervised Classification
 ## 
 ## Task Target Feature :: class
 ## 
-## Dataset ::  anneal  (openML ID =  1, version = 1.0)
-## 	Data frame with 898 rows and 39 columns
+## Dataset ::  labor  (openML ID =  4, version = 1.0)
+## 	Data frame with 57 rows and 17 columns
 ## 
 ## Estimation Procedure :: crossvalidation
 ## 	Data splits for estimation available.
