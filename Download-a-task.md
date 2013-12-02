@@ -5,9 +5,9 @@ http://openml.org/search.
 
 The following call returns an OpenML task object: 
 
+`task <- downloadOpenMLTask(id = 1)`
 
 ```r
-task <- downloadOpenMLTask(id = 1, show.info = FALSE)
 print(task)
 ```
 
