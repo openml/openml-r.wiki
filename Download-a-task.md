@@ -5,6 +5,41 @@ http://openml.org/search.
 
 The following call returns an OpenML task object: 
 
-`task <- downloadOpenMLTask(id = 1)`
+
+```r
+task <- downloadOpenMLTask(id = 1, show.info = FALSE)
+print(task)
+```
+
+```
+## 
+## Task ID ::  1 
+## 
+## Task Type ::  Supervised Classification
+## 
+## Task Target Feature :: class
+## 
+## Dataset ::  anneal  (openML ID =  1, version = 1.0)
+## 	Data frame with 898 rows and 39 columns
+## 
+## Estimation Procedure :: crossvalidation
+## 	Data splits for estimation available.
+## 	Parameters of the estimation procedure:
+## 	 number_repeats  =  1
+## 	 number_folds  =  10
+## 	 percentage  =  
+## 	 stratified_sampling  =  true
+## Predictions ::
+## 	Format = ARFF
+## 	Columns:
+## 		 confidence.classname  =  numeric
+## 		 fold  =  integer
+## 		 prediction  =  string
+## 		 repeat  =  integer
+## 		 row_id  =  integer
+## Evaluation Measures ::
+## predictive_accuracy
+```
+
 
 Note: You do not have to be registered at http://openml.org/ to download a task. 
