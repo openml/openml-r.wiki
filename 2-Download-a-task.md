@@ -49,4 +49,5 @@ Jump to:
 [1 Introduction](https://github.com/openml/r/wiki/1-Introduction)    
 2 Download a task  
 [3 Upload an implementation](https://github.com/openml/r/wiki/3-Upload-an-implementation)  
-[4 Upload predictions](https://github.com/openml/r/wiki/4-Upload-predictions)
+[4 Upload predictions](https://github.com/openml/r/wiki/4-Upload-predictions)  
+[5 Download performance measures](https://github.com/openml/r/wiki/5-Download-performance-measures)
