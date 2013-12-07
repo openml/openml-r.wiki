@@ -2,9 +2,8 @@ The R package openML is an interface to make interactions with the openML server
 
 For general information on what [OpenML](http://openml.org/) is, please have a look at the [Readme file](https://github.com/openml/OpenML/blob/master/README.md).
 
-Jump to:
-[2 Download a task](https://github.com/openml/r/wiki/2-Download-a-task)
-
-[3 Upload an implementation](https://github.com/openml/r/wiki/3-Upload-an-implementation)
-
+----------------------------------------------------------------------------------------------------------------------
+Jump to:   
+[2 Download a task](https://github.com/openml/r/wiki/2-Download-a-task)  
+[3 Upload an implementation](https://github.com/openml/r/wiki/3-Upload-an-implementation)  
 [4 Upload predictions](https://github.com/openml/r/wiki/4-Upload-predictions)
