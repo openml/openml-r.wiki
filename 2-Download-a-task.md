@@ -46,5 +46,7 @@ Note: You do not have to be registered at http://openml.org/ to download a task.
 
 ----------------------------------------------------------------------------------------------------------------------
 Jump to:    
+[1 Introduction](https://github.com/openml/r/wiki/1-Introduction)    
+2 Download a task
 [3 Upload an implementation](https://github.com/openml/r/wiki/3-Upload-an-implementation)  
 [4 Upload predictions](https://github.com/openml/r/wiki/4-Upload-predictions)
