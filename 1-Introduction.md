@@ -4,5 +4,7 @@ For general information on what [OpenML](http://openml.org/) is, please have a l
 
 Jump to:
 [2 Download a task](https://github.com/openml/r/wiki/2-Download-a-task)
+
 [3 Upload an implementation](https://github.com/openml/r/wiki/3-Upload-an-implementation)
+
 [4 Upload predictions](https://github.com/openml/r/wiki/4-Upload-predictions)
