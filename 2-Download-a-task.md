@@ -43,3 +43,8 @@ print(task)
 
 
 Note: You do not have to be registered at http://openml.org/ to download a task. 
+
+----------------------------------------------------------------------------------------------------------------------
+Jump to:    
+[3 Upload an implementation](https://github.com/openml/r/wiki/3-Upload-an-implementation)  
+[4 Upload predictions](https://github.com/openml/r/wiki/4-Upload-predictions)

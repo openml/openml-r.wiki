@@ -19,3 +19,6 @@ openML.impl <- createOpenMLImplementationForMLRLearner(learner)
 uploadOpenMLImplementation(openML.impl, session.hash = hash)
 ```
 
+----------------------------------------------------------------------------------------------------------------------
+Jump to:    
+[4 Upload predictions](https://github.com/openml/r/wiki/4-Upload-predictions)
